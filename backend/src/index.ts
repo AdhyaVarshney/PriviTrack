@@ -361,7 +361,7 @@ app.get("/api/audit-log", (_req, res) => {
   res.json({ entries: getAuditLog(), verified: verifyChainIntegrity() });
 });
 
-const PORT = 4000;
+const PORT = Number(process.env.PORT) || 4000;
 httpServer.listen(PORT, () => {
-  console.log(`PriviTrack backend running at http://localhost:${PORT}`);
+  console.log(`PriviTrack backend running on port ${PORT}`);
 });
