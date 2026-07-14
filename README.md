@@ -75,4 +75,6 @@ Open `http://localhost:5173` — use the "Employee Terminal" tab to submit/misus
 
 ## Team
 
-Add your team name, member names, and roles here.
+**Team OnlyMe**
+
+- Adhya Varshney — solo builder
