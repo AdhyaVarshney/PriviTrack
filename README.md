@@ -4,6 +4,9 @@
 
 Built for **FinSpark 2026** (Bank of Maharashtra) — Track 1: *Privileged Access Misuse & Insider Threat Detection*.
 
+**Live demo:** [privitrack.vercel.app](https://privitrack.vercel.app) — no setup needed, open it directly.
+*(Backend runs on a free-tier host and sleeps when idle — if it feels slow on first load, give it ~30-60s to wake up.)*
+
 ## The problem
 
 Banks grant IT admins and staff privileged (high-level) access to sensitive databases — customer records, credit card details, KYC data. Legacy systems cannot tell a legitimate query from a malicious internal data-theft attempt in real time. Once an insider decides to misuse their access, traditional firewalls don't stop them — the theft is usually only discovered days or weeks later during a manual audit, by which point the data is already gone.
